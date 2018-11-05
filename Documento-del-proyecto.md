@@ -9,3 +9,5 @@ Detallamos cómo deben de interactuar los varios colaboradores con este reposito
 * Cuando se quieran incorporar cambios de otra rama a master, se debe de abrir un pull request. Una vez abierto, es necesario que los cambios pasen todos los tests dentro del proyecto y que alguien los revise manualmente. Si se encontrase algún problema con el código, se deben de solicitar las modificaciones necesarias al colaborador que intentó introducir los cambios.
 ### Gestión de la construcción e integración continua
 TODO: Eduardo del Palacio Lirola
+### Gestión de incidencias
+TODO
