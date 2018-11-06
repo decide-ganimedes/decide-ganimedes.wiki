@@ -10,7 +10,7 @@ Detallamos cómo deben de interactuar los varios colaboradores con este reposito
 ### Gestión de la construcción e integración continua
 Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
 ### Gestión de incidencias
-* TODO: Etiquetas para prioridades y tipos de incidencia.
-* TODO: Proyecto para gestionar el estado de las incidencias.
-* TODO: Asignación de incidencias para gestionar roles.
+* TODO: [Etiquetas](https://help.github.com/articles/about-labels/) para prioridades y tipos de incidencia.
+* TODO: [Proyecto](https://help.github.com/articles/about-project-boards/) para gestionar el estado de las incidencias.
+* TODO: [Asignación](https://help.github.com/articles/assigning-issues-and-pull-requests-to-other-github-users/) de incidencias para gestionar roles.
 * TODO: Explicación de la colaboración y comunicaciones a través de incidencias.
