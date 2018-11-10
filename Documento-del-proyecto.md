@@ -8,7 +8,7 @@ Detallamos cómo deben de interactuar los varios colaboradores con este reposito
 * Los commits deben de realizarse siempre a una rama distinta a master. La configuración del repositorio es actualmente tal que intentar ir en contra de esto es sencillamente imposible, pero se menciona en caso de que diese lugar a confusión.
 * Cuando se quieran incorporar cambios de otra rama a master, se debe de abrir un pull request. Una vez abierto, es necesario que los cambios pasen todos los tests dentro del proyecto y que alguien los revise manualmente. Si se encontrase algún problema con el código, se deben de solicitar las modificaciones necesarias al colaborador que intentó introducir los cambios.
 ### Gestión de la construcción e integración continua
-Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
+Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a la rama master de este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
 ### Gestión de incidencias
 
 ### Etiquetas: prioridades y tipos
