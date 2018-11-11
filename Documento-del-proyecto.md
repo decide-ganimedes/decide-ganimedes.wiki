@@ -34,8 +34,8 @@ A continuación, se muestran los estados en los que una incidencia puede encontr
 * _Aceptado:_ En él se encuentran las incidencias en estado _'Nuevo'_ que tras una revisión han sido aprobadas, pero siguen estando pendiente de ser ejecutadas.
 * _Comenzado_: Las incidencias sobre las que actualmente se está trabajando. También se encuentran en él aquellas incidencias cerradas que vuelvan a ser abiertas.
 * _Arreglado_: Se encuentran las incidencias que recientemente acaban de ser terminadas y esperan la revisión para pasar al status de _'Verificado'_.
-* _Verificado_: Estado al que pasan aquellas incidencias que han recibido una revisión satisfactoria*.
-* _Cerrado_: Estado al que pertenecen todas las incidencias que se han dado por finalizadas oficialmente tras una revisión*.
+* _Verificado_: Estado al que pasan aquellas incidencias que han recibido una revisión satisfactoria *.
+* _Cerrado_: Estado al que pertenecen todas las incidencias que se han dado por finalizadas oficialmente tras una revisión.
 
 \* Un miembro del equipo (diferente al creador de incidencia) la revisa y decide si esta queda finalizada o vuelve a ser mandada a _'Comenzado'_.
 
