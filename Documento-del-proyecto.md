@@ -43,5 +43,3 @@ Para la gestión del estado de las incidencias se usará la [herramienta de gest
 
 #### Asignación
 De forma general, cada incidencia será asignada al coordinador/es del subsistema/s al que esta haga referencia. En el caso de que el subsistema no esté gestionado por ningún grupo o la incidencia sea de carácter general, deberá de debatirse qué grupo asumirá la tarea.
-
-* TODO: Explicación de la colaboración y comunicaciones a través de incidencias.
