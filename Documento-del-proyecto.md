@@ -21,7 +21,7 @@ Dependiendo del ámbito al que la etiqueta haga referencia, diferenciaremos dos 
 
 * __Etiquetas de tipología de incidencia__
 	Clasifican la incidencia según el contenido principal de la misma.
-	`bug` `ayuda` `mejora` `duplicado` `ayuda necesaria` `inválido` `wontfix` `pregunta`
+	`bug` `ayuda` `mejora` `duplicado` `inválido` `wontfix` `pregunta`
 
 Para la gestión de incidencias se usará la [herramienta de tracking](https://github.com/Eddydpyl/decide-ganimedes/issues) que provee la plataforma GitHub.
 
