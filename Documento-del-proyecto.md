@@ -36,11 +36,11 @@ A continuación, se muestran los estados en los que una incidencia puede encontr
 * _Arreglado_: Se encuentran las incidencias que recientemente acaban de ser terminadas y esperan conseguir el status de _'Cerrado'_.
 * _Verificado/Cerrado_: Estado al que pertenecen todas las incidencias que se han dado por finalizadas oficialmente tras una revisión*.
 
-*Un miembro del equipo (diferente al creador de incidencia) la revisa y decide si esta queda finalizada o vuelve a ser mandada a _'Comenzado'_.
+\* Un miembro del equipo (diferente al creador de incidencia) la revisa y decide si esta queda finalizada o vuelve a ser mandada a _'Comenzado'_.
 
 Para la gestión del estado de las incidencias se usará la [herramienta de gestión de Proyectos](https://github.com/Eddydpyl/decide-ganimedes/issues) que provee la plataforma GitHub.
 
 #### Asignación
-De forma general, cada incidencia será asignada al coordinador/es del subsistema/s al que esta haga referencia. En el caso de que el subsistema no esté gestionado por ningún grupo o la incidencia sea de carácter general, el proceso deberá de ser un poco más involucrado y deberá de debatirse qué grupo asumirá la tarea.
+De forma general, cada incidencia será asignada al coordinador/es del subsistema/s al que esta haga referencia. En el caso de que el subsistema no esté gestionado por ningún grupo o la incidencia sea de carácter general, deberá de debatirse qué grupo asumirá la tarea.
 
 * TODO: Explicación de la colaboración y comunicaciones a través de incidencias.
