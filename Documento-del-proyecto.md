@@ -7,6 +7,32 @@ Detallamos cómo deben de interactuar los varios colaboradores con este reposito
 * Los mensajes de los commit deben de ser al mismo tiempo cortos y descriptivos. Se recomienda hacer uso de las [herramientas de referencias](https://help.github.com/articles/autolinked-references-and-urls/) que provee la plataforma Github.
 * Los commits deben de realizarse siempre a una rama distinta a master. La configuración del repositorio es actualmente tal que intentar ir en contra de esto es sencillamente imposible, pero se menciona en caso de que diese lugar a confusión.
 * Cuando se quieran incorporar cambios de otra rama a master, se debe de abrir un pull request. Una vez abierto, es necesario que los cambios pasen todos los tests dentro del proyecto y que alguien los revise manualmente. Si se encontrase algún problema con el código, se deben de solicitar las modificaciones necesarias al colaborador que intentó introducir los cambios.
+#### Plantilla para la realización de _pull requests_  <sup>1, 2, 3</sup>
+_\<Tipo\> y Título:_ Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos. El campo tipo hará referencia a uno de los siguientes valores:
+
+ - __feat:__ Nueva funcionalidad.
+ - __fix:__ Se ha arreglado un bug.
+ - __docs:__ Cambios en la documentación.
+ - __style:__ Formateo, falta de `;`, etc. Sin cambios en el código.
+ - __refactor:__ Refactorización aplicada al código.
+ - __test:__ Añadir nuevos tests, refactorizar los existentes. Sin cambios en el código en producción.
+ - __chore:__ Actualización de tareas generales. Sin cambios en el código.
+
+_Descripción:_ Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados. Cuando un _pull request_ esté relacionado con una incidencia abierta, señalar la misma dentro del mismo.
+
+ \* _Línea en blanco_\*
+ 
+(Optativo) _Pie:_ Indicar las incidencias que se cierran con la realización del _pull request_ usando el prefijo "Closes" y el número de la incidencia (precedidos por "#"). En caso de referenciar a más de una se separarán sus números con comas.
+<hr>
+
+Es importante denotar que las palabras clave _Tipo, Título, Descripción y Pie_ no deben aparecer en un mensaje real de _pull request_. El único propósito de las mismas es el de clarificar los apartados que se deben redactar y el contenido de los mismos.
+
+<sup>1</sup> Esta plantilla es una versión adaptada de la que se puede encontrar en la sección _¿Cómo y cuándo hacer commit?_ del [Tema 3: Gestión del código fuente](https://hdvirtual.us.es/discovirt/index.php/s/x4R65cEHdeHrJoj#pdfviewer) (Diapositiva 57)
+
+<sup>2</sup> Esta plantilla contiene elementos adaptados de la guía [_Karma - Git Commit Msg_](http://karma-runner.github.io/0.10/dev/git-commit-msg.html)
+
+<sup>3</sup> Esta plantilla es una adaptación de la realizada por _Decide-Ganímedes-Visualización_
+
 ### Gestión de la construcción e integración continua
 Se usará un sistema de integración continua que construya el proyecto y ejecute los tests de todos los módulos cada vez que se realice un commit a la rama master de este repositorio. Tal y como se mencionaba en el anterior apartado, será necesario que el proyecto se construya correctamente y que todos estos tests pasen antes de poderse incorporar los cambios a la rama master.
 ### Gestión de incidencias
